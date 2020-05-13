@@ -4,7 +4,7 @@ Some links to websites and designs that we like and we could borrow ideas from.
 
  - https://timeandnavigation.si.edu/timeline2 but scrolling the right way
  - https://www.computerhistory.org/timeline/2010/ double timeline
-
+ - ![](https://miro.medium.com/max/2000/1*x5CWJd9nx5CcVC1VIiyJ8A.png)
 
 
 
