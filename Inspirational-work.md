@@ -1,5 +1,21 @@
-Some links to websites and designs that we like and we could borrow ideas from:
+Some links to websites and designs that we like and we could borrow ideas from.
 
- - [Red Badger website](http://red-badger.com/)
+## Timeline designs
+
+ - TBD
+
+
+## Related work
+
+ - https://openprescribing.net/
+ - https://technation.io/report2020/
+ - https://2019.stateofeuropeantech.com/
+ - https://data.london.gov.uk/
+ - https://makingtheleap.org.uk/
+ - (ODI Open Data Institute)
+ - https://www.gov.uk/government/news/social-mobility-barometer-poll-results-for-2019
+ - Bridge Group: https://www.thebridgegroup.org.uk/
+ - Social Mobility Comission
+
 
   
