@@ -3,6 +3,8 @@ Some links to websites and designs that we like and we could borrow ideas from.
 ## Timeline designs
 
  - https://timeandnavigation.si.edu/timeline2 but scrolling the right way
+ - https://www.computerhistory.org/timeline/2010/ double timeline
+
 
 
 
